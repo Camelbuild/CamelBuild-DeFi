@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-label="Projected Total Value Locked growth chart">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d20"/>
+      <stop offset="1" stop-color="#0d1330"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="430" rx="14" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="428" rx="13" fill="none" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="40" y="34" font-family="'Segoe UI', Inter, sans-serif" font-size="19" font-weight="700" fill="#f1f5f9">
+    Projected Total Value Locked (TVL)
+  </text>
+  <text x="920" y="34" text-anchor="end" font-family="'Segoe UI', Inter, sans-serif" font-size="13" fill="#64748b">
+    Design target trajectory · post-launch, first 4 quarters
+  </text>
+
+  <!-- horizontal grid -->
+  <g stroke="#1f2a4a" stroke-width="1" stroke-dasharray="4 6">
+    <line x1="70" y1="60"  x2="930" y2="60"/>
+    <line x1="70" y1="122" x2="930" y2="122"/>
+    <line x1="70" y1="184" x2="930" y2="184"/>
+    <line x1="70" y1="246" x2="930" y2="246"/>
+    <line x1="70" y1="308" x2="930" y2="308"/>
+  </g>
+  <line x1="70" y1="370" x2="930" y2="370" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- y axis labels -->
+  <g font-family="'Segoe UI', Inter, sans-serif" font-size="12" fill="#64748b" text-anchor="end">
+    <text x="58" y="64">$300M</text>
+    <text x="58" y="126">$240M</text>
+    <text x="58" y="188">$180M</text>
+    <text x="58" y="250">$120M</text>
+    <text x="58" y="312">$60M</text>
+    <text x="58" y="374">$0</text>
+  </g>
+
+  <!-- area + line -->
+  <path d="M70,370 L70,367.9 L213,357.6 L357,333.8 L500,289.7 L643,225.3 L787,158.8 L930,81.3 L930,370 Z"
+        fill="url(#area)"/>
+  <path d="M70,367.9 L213,357.6 L357,333.8 L500,289.7 L643,225.3 L787,158.8 L930,81.3"
+        fill="none" stroke="url(#line)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- points -->
+  <g fill="#0b1020" stroke="#22d3ee" stroke-width="3">
+    <circle cx="70"  cy="367.9" r="5"/>
+    <circle cx="213" cy="357.6" r="5"/>
+    <circle cx="357" cy="333.8" r="5"/>
+    <circle cx="500" cy="289.7" r="5"/>
+    <circle cx="643" cy="225.3" r="5"/>
+    <circle cx="787" cy="158.8" r="5"/>
+    <circle cx="930" cy="81.3"  r="5"/>
+  </g>
+
+  <!-- value labels -->
+  <g font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="700" fill="#e2e8f0" text-anchor="middle">
+    <text x="70"  y="352">$2M</text>
+    <text x="213" y="342">$12M</text>
+    <text x="357" y="318">$35M</text>
+    <text x="500" y="274">$78M</text>
+    <text x="643" y="210">$140M</text>
+    <text x="787" y="143">$205M</text>
+    <text x="920" y="70">$280M</text>
+  </g>
+
+  <!-- x axis labels -->
+  <g font-family="'Segoe UI', Inter, sans-serif" font-size="12.5" fill="#94a3b8" text-anchor="middle">
+    <text x="70"  y="396">Q4 '26</text>
+    <text x="213" y="396">Q1 '27</text>
+    <text x="357" y="396">Q2 '27</text>
+    <text x="500" y="396">Q3 '27</text>
+    <text x="643" y="396">Q4 '27</text>
+    <text x="787" y="396">Q1 '28</text>
+    <text x="930" y="396">Q2 '28</text>
+  </g>
+
+  <text x="40" y="418" font-family="'Segoe UI', Inter, sans-serif" font-size="12" fill="#475569" font-style="italic">
+    Illustrative projection for planning purposes only — not actual on-chain data, not financial advice.
+  </text>
+</svg>

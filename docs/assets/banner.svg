@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="CamelBuild DeFi Suite — Decentralized Exchange, Staking, Lending">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b1a"/>
+      <stop offset="0.5" stop-color="#0d1330"/>
+      <stop offset="1" stop-color="#141b4a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="hexFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f472b6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
+
+  <ellipse cx="170" cy="40" rx="330" ry="230" fill="url(#glowA)"/>
+  <ellipse cx="1040" cy="300" rx="330" ry="230" fill="url(#glowB)"/>
+  <ellipse cx="1120" cy="30" rx="240" ry="170" fill="url(#glowC)"/>
+
+  <!-- logo mark: hexagon + three connected protocol nodes -->
+  <g>
+    <polygon points="600,48 641.6,72 641.6,120 600,144 558.4,120 558.4,72"
+             fill="url(#hexFill)" stroke="url(#accent)" stroke-width="3" stroke-linejoin="round"/>
+    <g stroke="#e2e8f0" stroke-opacity="0.85" stroke-width="2">
+      <line x1="600" y1="96" x2="600" y2="70"/>
+      <line x1="600" y1="96" x2="579" y2="113"/>
+      <line x1="600" y1="96" x2="621" y2="113"/>
+    </g>
+    <circle cx="600" cy="96" r="9" fill="#22d3ee"/>
+    <circle cx="600" cy="70" r="7" fill="#6366f1"/>
+    <circle cx="579" cy="113" r="7" fill="#f472b6"/>
+    <circle cx="621" cy="113" r="7" fill="#34d399"/>
+  </g>
+
+  <text x="600" y="212" text-anchor="middle"
+        font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif"
+        font-size="56" font-weight="700" fill="#f8fafc" letter-spacing="1">CamelBuild DeFi Suite</text>
+
+  <text x="600" y="250" text-anchor="middle"
+        font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif"
+        font-size="20" font-weight="500" fill="#94a3b8" letter-spacing="5">DEX  ·  STAKING  ·  LENDING</text>
+
+  <g opacity="0.9">
+    <path d="M300 288 L360 288 L392 268 L440 288 L470 262 L520 288 L560 288"
+          fill="none" stroke="url(#spark)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M640 288 L680 288 L712 268 L760 288 L790 262 L840 288 L900 288"
+          fill="none" stroke="url(#spark)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(0,0)"/>
+  </g>
+
+  <text x="600" y="294" text-anchor="middle"
+        font-family="'Segoe UI', Inter, system-ui, sans-serif"
+        font-size="13" fill="#64748b" letter-spacing="3">OPEN SOURCE  ·  MODULAR  ·  SPEC v0.1</text>
+
+  <rect x="0" y="314" width="1200" height="6" fill="url(#accent)" opacity="0.9"/>
+  <rect x="1" y="1" width="1198" height="318" rx="13" fill="none" stroke="#1e293b" stroke-width="2"/>
+</svg>
